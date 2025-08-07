@@ -1,0 +1,4 @@
+com\example\app\MainApp.class
+com\example\util\HibernateUtil.class
+com\example\entity\Citizen.class
+com\example\entity\Passport.class
